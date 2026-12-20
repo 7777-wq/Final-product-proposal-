@@ -1,40 +1,26 @@
-# Final Project Proposal
-## Product & Target Reader
-Platform: Notion · web
-Target reader: Postgraduate translation students managing collaborative translation projects.
+# Documentation Project Proposal
+## Product
+GitHub web interface
+
+## Target reader
+Beginner student users who are new to GitHub, using desktop‑browser.
 
 ## Tasks
-- Core task: Create a shared database to track translation progress
-- Related task 1: Assign translation subtasks and add review comments
-- Related task 2: Export the database data for translation practice reports
+- Core task(quick‑start): Create a new private GitHub repository
+- Related task 1: Invite collaborators to your repository
+- Related task 2: Check pending collaboration invitations
 
-## Scope
-This guide covers creating a shared database, inviting collaborators, task assignment, and CSV export on the web version of Notion.
-It excludes Notion automation, premium features, and mobile app operations.
+## Document plan
+- quick‑start.md: Core task for new users
+- user‑guide.md: Two related collaboration tasks
+- faq.md: Frequently asked questions about repository collaboration
+- AGENTS.md: AI editing rules
+- review‑report.md: Project review evidence
 
-## Document Plan
-1. Prerequisites: Log in to a valid Notion web account
-2. Step-by-step tutorial for the core task
-3. Guides for the two related tasks
-4. Common troubleshooting
-5. Simple usability test plan
-# Final Project Proposal
-## Product & Target Reader
-Platform: Notion · web
-Target reader: Postgraduate translation students managing collaborative translation projects.
+## Guides
+- [Quick start](quick-start.md)
+- [User guide](user-guide.md)
+- [FAQ](faq.md)
 
-## Tasks
-- Core task: Create a shared database to track translation progress
-- Related task 1: Assign translation subtasks and add review comments
-- Related task 2: Export the database data for translation practice reports
-
-## Scope
-This guide covers creating a shared database, inviting collaborators, task assignment, and CSV export on the web version of Notion.
-It excludes Notion automation, premium features, and mobile app operations.
-
-## Document Plan
-1. Prerequisites: Log in to a valid Notion web account
-2. Step-by-step tutorial for the core task
-3. Guides for the two related tasks
-4. Common troubleshooting
-5. Simple usability test plan
+Reference: GitHub Hello World tutorial <https://docs.github.com/en/get-started/using-github/hello-world>
+I place prerequisites before numbered steps so readers know requirements before they begin the task.
